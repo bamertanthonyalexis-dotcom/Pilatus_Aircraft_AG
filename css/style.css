@@ -1,0 +1,1408 @@
+
+/* =========================================
+   GRUNDEINSTELLUNGEN
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f5f7fa;
+    color: #172438;
+    overflow-x: hidden;
+}
+/* =========================================
+   NAVIGATION
+========================================= */
+
+.navbar {
+    min-height: 110px;
+    padding: 12px 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #fff;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 3px 20px rgba(0, 0, 0, 0.05);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    flex-shrink: 0;
+}
+
+.logo img {
+    width: 230px;
+    height: auto;
+    max-height: 90px;
+    object-fit: contain;
+}
+
+.navbar nav {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 22px;
+    flex-wrap: wrap;
+}
+
+.navbar nav a {
+    text-decoration: none;
+    color: #35445a;
+    font-size: 14px;
+    font-weight: 600;
+    white-space: nowrap;
+    transition: color 0.3s;
+    position: relative;
+}
+
+.navbar nav a::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 2px;
+    background: #e6a32e;
+    bottom: -8px;
+    left: 0;
+    transition: width 0.3s;
+}
+
+.navbar nav a:hover::after,
+.navbar nav a.active::after {
+    width: 100%;
+}
+
+.navbar nav a:hover,
+.navbar nav a.active {
+    color: #e6a32e;
+}
+
+
+
+/* =========================================
+   STARTSEITE – HERO
+========================================= */
+
+.hero {
+    min-height: 650px;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(7, 25, 48, 0.85),
+            rgba(7, 25, 48, 0.45),
+            rgba(7, 25, 48, 0.15)
+        ),
+        url("../Bilder/pilatus_schnupperlehre.png");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    align-items: center;
+    position: relative;
+    padding: 80px 12%;
+    color: #fff;
+}
+
+.hero-content {
+    max-width: 650px;
+    animation: slideIn 1s ease;
+}
+
+.subtitle {
+    color: #e6a32e;
+    letter-spacing: 4px;
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-size: clamp(45px, 6vw, 75px);
+    line-height: 1.1;
+    margin-bottom: 25px;
+    font-weight: 800;
+}
+
+.hero h1 span {
+    color: #e6a32e;
+}
+
+.hero-text {
+    font-size: 17px;
+    line-height: 1.8;
+    color: #f0f2f5;
+    max-width: 520px;
+    margin-bottom: 35px;
+}
+
+
+/* =========================================
+   UNTERSEITEN – HERO
+========================================= */
+
+.page-hero {
+    min-height: 420px;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(7, 25, 48, 0.95),
+            rgba(7, 25, 48, 0.75),
+            rgba(7, 25, 48, 0.45)
+        ),
+        url("../Bilder/pilatus_schnupperlehre.png");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    align-items: center;
+    padding: 70px 12%;
+    color: #fff;
+}
+
+.page-hero-content {
+    max-width: 800px;
+    animation: slideIn 1s ease;
+}
+
+.page-hero h1 {
+    font-size: clamp(40px, 5vw, 65px);
+    line-height: 1.15;
+    margin-bottom: 25px;
+    font-weight: 800;
+}
+
+.page-hero h1 span {
+    color: #e6a32e;
+}
+
+.page-hero-content > p:last-child {
+    font-size: 17px;
+    line-height: 1.8;
+    color: #d4dce7;
+    max-width: 650px;
+}
+
+
+/* =========================================
+   EINLEITUNG UND ALLGEMEINE ABSCHNITTE
+========================================= */
+
+.intro {
+    max-width: 850px;
+    margin: auto;
+    padding: 110px 30px;
+    text-align: center;
+}
+
+.section-label {
+    color: #d18b19;
+    font-weight: bold;
+    letter-spacing: 3px;
+    font-size: 12px;
+    margin-bottom: 20px;
+}
+
+.intro h2,
+.video-heading h2 {
+    font-size: 40px;
+    margin-bottom: 25px;
+    color: #102b4e;
+}
+
+.intro p {
+    font-size: 17px;
+    line-height: 1.9;
+    color: #657286;
+}
+
+.content-section {
+    padding: 90px 8%;
+}
+
+.section-intro {
+    max-width: 800px;
+    margin: 0 auto 55px;
+    text-align: center;
+}
+
+.section-intro h2 {
+    font-size: 40px;
+    color: #102b4e;
+    margin-bottom: 20px;
+}
+
+.section-intro > p:last-child {
+    color: #657286;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+
+/* =========================================
+   BERUF VORSTELLEN
+========================================= */
+
+.info-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.info-card {
+    background: #fff;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.05);
+    border-top: 4px solid #e6a32e;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.info-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.1);
+}
+
+.card-number {
+    color: #d18b19;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 18px;
+}
+
+.info-card h3 {
+    color: #102b4e;
+    font-size: 23px;
+    line-height: 1.3;
+    margin-bottom: 20px;
+}
+
+.info-card p {
+    color: #657286;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.info-card ul,
+.location-content ul {
+    list-style: none;
+    margin-top: 20px;
+}
+
+.info-card li,
+.location-content li {
+    position: relative;
+    padding-left: 25px;
+    margin-bottom: 13px;
+    color: #4d5c70;
+    line-height: 1.6;
+}
+
+.info-card li::before,
+.location-content li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: #d18b19;
+    font-weight: bold;
+}
+
+
+/* =========================================
+   ZEITPLAN / TIMELINE
+========================================= */
+
+.timeline {
+    border-left: 2px solid #e6a32e;
+    margin: 25px 0 0 8px;
+    padding-left: 25px;
+}
+
+.timeline-item {
+    position: relative;
+    margin-bottom: 30px;
+}
+
+.timeline-item:last-child {
+    margin-bottom: 0;
+}
+
+.timeline-item::before {
+    content: "";
+    position: absolute;
+    left: -33px;
+    top: 4px;
+    width: 13px;
+    height: 13px;
+    border-radius: 50%;
+    background: #e6a32e;
+    border: 3px solid #fff;
+}
+
+.timeline-item strong {
+    color: #d18b19;
+    font-size: 13px;
+    letter-spacing: 1px;
+}
+
+.timeline-item h4 {
+    color: #102b4e;
+    font-size: 17px;
+    margin: 8px 0;
+}
+
+.timeline-item p {
+    margin-bottom: 0;
+}
+
+
+/* =========================================
+   ANFORDERUNGEN
+========================================= */
+
+.requirement-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.requirement-card {
+    background: #fff;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.requirement-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.1);
+}
+
+.requirement-number {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    background: #102b4e;
+    color: #e6a32e;
+    font-weight: bold;
+    margin-bottom: 22px;
+}
+
+.requirement-card h3 {
+    color: #102b4e;
+    font-size: 21px;
+    margin-bottom: 15px;
+    line-height: 1.35;
+}
+
+.requirement-card p {
+    color: #657286;
+    line-height: 1.8;
+    margin-bottom: 18px;
+}
+
+.requirement-card ul {
+    list-style: none;
+}
+
+.requirement-card li {
+    color: #4d5c70;
+    padding-left: 23px;
+    position: relative;
+    margin-bottom: 12px;
+    line-height: 1.6;
+}
+
+.requirement-card li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: #d18b19;
+    font-weight: bold;
+}
+
+
+/* =========================================
+   FIRMENINFORMATIONEN
+========================================= */
+
+.company-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.company-card {
+    background: #fff;
+    padding: 30px 25px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s;
+}
+
+.company-card:hover {
+    transform: translateY(-5px);
+}
+
+.company-highlight {
+    display: block;
+    color: #d18b19;
+    font-size: 27px;
+    font-weight: 800;
+    margin-bottom: 15px;
+}
+
+.company-card h3 {
+    color: #102b4e;
+    margin-bottom: 12px;
+    font-size: 19px;
+}
+
+.company-card p {
+    color: #657286;
+    line-height: 1.7;
+}
+
+.company-description {
+    background: #102b4e;
+    color: #fff;
+    padding: 40px;
+    border-radius: 12px;
+    margin-top: 30px;
+}
+
+.company-description h3 {
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.company-description p {
+    color: #d4dce7;
+    line-height: 1.8;
+}
+
+
+/* =========================================
+   FLUGZEUGGALERIE
+========================================= */
+
+.aircraft-section {
+    background: #fff;
+    padding: 90px 8%;
+}
+
+.aircraft-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.aircraft-card {
+    background: #f5f7fa;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.aircraft-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.12);
+}
+
+.aircraft-image {
+    height: 220px;
+    background: #e9edf2;
+    overflow: hidden;
+}
+
+.aircraft-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    padding: 15px;
+    transition: transform 0.5s;
+}
+
+.aircraft-card:hover .aircraft-image img {
+    transform: scale(1.05);
+}
+
+.aircraft-info {
+    padding: 25px;
+}
+
+.aircraft-type {
+    color: #d18b19;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.aircraft-info h3 {
+    color: #102b4e;
+    font-size: 25px;
+    margin: 10px 0 12px;
+}
+
+.aircraft-info p {
+    color: #657286;
+    line-height: 1.7;
+}
+
+.source-note {
+    text-align: center;
+    color: #8290a2;
+    font-size: 13px;
+    margin-top: 35px;
+}
+
+
+/* =========================================
+   BESONDERHEITEN VON PILATUS
+========================================= */
+
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.feature-item {
+    background: #fff;
+    border-left: 4px solid #e6a32e;
+    padding: 28px;
+    border-radius: 8px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.04);
+}
+
+.feature-item h3 {
+    color: #102b4e;
+    font-size: 19px;
+    margin-bottom: 12px;
+}
+
+.feature-item p {
+    color: #657286;
+    line-height: 1.7;
+}
+
+
+/* =========================================
+   STANDORT UND MITARBEITER
+========================================= */
+
+.location-section {
+    background: #102b4e;
+    padding: 80px 10%;
+    color: #fff;
+}
+
+.location-content {
+    max-width: 850px;
+    margin: auto;
+}
+
+.location-content h2 {
+    font-size: 38px;
+    margin-bottom: 25px;
+}
+
+.location-content li {
+    color: #d4dce7;
+    font-size: 17px;
+}
+
+.location-content li::before {
+    color: #e6a32e;
+}
+
+
+/* =========================================
+   VORTEILE VON PILATUS
+========================================= */
+
+.benefit-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.benefit-card {
+    background: #fff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.05);
+    border-bottom: 4px solid #e6a32e;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.benefit-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.1);
+}
+
+.benefit-number {
+    display: block;
+    color: #d18b19;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.benefit-card h3 {
+    color: #102b4e;
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.benefit-card p {
+    color: #657286;
+    line-height: 1.8;
+}
+
+.benefit-ending {
+    background: #102b4e;
+    color: #fff;
+    text-align: center;
+    padding: 90px 25px;
+}
+
+.benefit-ending h2 {
+    font-size: 38px;
+    margin-bottom: 20px;
+}
+
+.benefit-ending p:last-child {
+    color: #c6d1df;
+    max-width: 650px;
+    margin: auto;
+    line-height: 1.8;
+}
+
+
+/* =========================================
+   SCHNUPPERLEHRE / ABSCHLUSSSEITE
+========================================= */
+
+.application-section {
+    max-width: 1200px;
+    margin: auto;
+    padding: 100px 30px;
+    display: grid;
+    grid-template-columns: 1.4fr 0.8fr;
+    gap: 60px;
+    align-items: center;
+}
+
+.application-content h2 {
+    font-size: 42px;
+    color: #102b4e;
+    margin-bottom: 30px;
+}
+
+.application-content p:not(.section-label) {
+    color: #657286;
+    font-size: 17px;
+    line-height: 1.9;
+    margin-bottom: 20px;
+}
+
+.application-highlight {
+    background: #102b4e;
+    color: #fff;
+    padding: 45px 35px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.12);
+}
+
+.application-symbol {
+    display: inline-flex;
+    width: 75px;
+    height: 75px;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid #e6a32e;
+    border-radius: 50%;
+    color: #e6a32e;
+    font-size: 35px;
+    font-weight: normal;
+    margin-bottom: 25px;
+}
+
+.application-highlight p {
+    color: #e6a32e;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 18px;
+}
+
+.application-highlight h3 {
+    font-size: 25px;
+    line-height: 1.5;
+}
+
+
+/* =========================================
+   STARTSEITE – VIDEO
+========================================= */
+
+.video-section {
+    padding: 90px 10%;
+    background: #fff;
+}
+
+.video-heading {
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    gap: 40px;
+    margin-bottom: 35px;
+}
+
+.video-heading p {
+    max-width: 400px;
+    color: #657286;
+    line-height: 1.8;
+    padding-bottom: 25px;
+}
+
+.video-container {
+    overflow: hidden;
+    border-radius: 12px;
+    background: #071930;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.15);
+}
+
+.video-container video {
+    display: block;
+    width: 100%;
+    max-height: 650px;
+}
+
+
+/* =========================================
+   STARTSEITE – ABSCHLUSS
+========================================= */
+
+.cta-section {
+    background: #102b4e;
+    color: #fff;
+    text-align: center;
+    padding: 100px 25px;
+}
+
+.cta-section > p:first-child {
+    color: #e6a32e;
+    letter-spacing: 3px;
+    font-size: 12px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.cta-section h2 {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.cta-section p {
+    color: #c6d1df;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+
+/* =========================================
+   FOOTER
+========================================= */
+
+footer {
+    background: #081a30;
+    color: #fff;
+    padding: 45px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+footer p {
+    color: #aab6c5;
+    font-size: 14px;
+}
+
+.copyright {
+    color: #8290a2;
+    font-size: 12px;
+}
+
+
+/* =========================================
+   ANIMATIONEN
+========================================= */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(45px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateX(-40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 1100px) {
+
+    .navbar {
+    height: auto;
+    padding: 20px 5%;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.navbar nav {
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+    .hero {
+        padding: 80px 8%;
+    }
+
+    .page-hero {
+        padding: 70px 8%;
+    }
+
+    .requirement-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .company-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .aircraft-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .benefit-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .feature-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+/* =========================================
+   SMARTPHONE
+========================================= */
+
+@media (max-width: 650px) {
+
+    .navbar nav {
+        gap: 15px;
+    }
+
+    .navbar nav a {
+        font-size: 12px;
+    }
+
+    .logo img {
+        width: 190px;
+    }
+
+    .hero {
+        min-height: 550px;
+        padding: 60px 7%;
+        background-position: center;
+    }
+
+    .hero h1 {
+        font-size: 43px;
+    }
+
+    .hero-text {
+        font-size: 15px;
+    }
+
+    .page-hero {
+        min-height: 380px;
+        padding: 60px 7%;
+        background-position: center;
+    }
+
+    .page-hero h1 {
+        font-size: 40px;
+    }
+
+    .page-hero-content > p:last-child {
+        font-size: 15px;
+    }
+
+    .intro {
+        padding: 75px 25px;
+    }
+
+    .intro h2,
+    .video-heading h2,
+    .cta-section h2 {
+        font-size: 30px;
+    }
+
+    .content-section {
+        padding: 65px 5%;
+    }
+
+    .section-intro h2 {
+        font-size: 30px;
+    }
+
+    .section-intro > p:last-child {
+        font-size: 15px;
+    }
+
+    .info-grid,
+    .requirement-grid,
+    .company-grid,
+    .aircraft-grid,
+    .feature-grid,
+    .benefit-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .info-card,
+    .requirement-card,
+    .benefit-card {
+        padding: 27px;
+    }
+
+    .aircraft-section {
+        padding: 65px 5%;
+    }
+
+    .aircraft-image {
+        height: 200px;
+    }
+
+    .company-description {
+        padding: 30px;
+    }
+
+    .location-section {
+        padding: 65px 7%;
+    }
+
+    .location-content h2 {
+        font-size: 30px;
+    }
+
+    .application-section {
+        grid-template-columns: 1fr;
+        gap: 35px;
+        padding: 70px 7%;
+    }
+
+    .application-content h2 {
+        font-size: 32px;
+    }
+
+    .application-content p:not(.section-label) {
+        font-size: 15px;
+    }
+
+    .video-section {
+        padding: 70px 5%;
+    }
+
+    .video-heading {
+        display: block;
+    }
+
+    .video-heading p {
+        padding-bottom: 0;
+        margin-top: 15px;
+    }
+
+    .cta-section {
+        padding: 75px 20px;
+    }
+
+    .benefit-ending {
+        padding: 70px 25px;
+    }
+
+    .benefit-ending h2 {
+        font-size: 30px;
+    }
+
+    footer {
+        flex-direction: column;
+        text-align: center;
+    }
+
+}
+
+
+/* =========================================
+   WENIGER BEWEGUNG
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+    }
+
+}
+/* ========================================
+   KONTAKTSEITE
+======================================== */
+
+
+/* HERO-BEREICH */
+
+.contact-hero {
+    background-position: center;
+}
+
+
+/* ALLGEMEINE ÜBERSCHRIFTEN */
+
+.contact-heading {
+    text-align: center;
+    max-width: 750px;
+    margin: 0 auto 55px;
+}
+
+.contact-heading h2 {
+    font-size: 40px;
+    color: #102b4e;
+    margin-bottom: 20px;
+}
+
+.contact-heading > p:last-child {
+    color: #657286;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+
+/* WICHTIGE LINKS */
+
+.contact-links-section {
+    padding: 90px 8%;
+    background: #fff;
+}
+
+.contact-card-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.contact-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    background: #f5f7fa;
+    padding: 35px;
+    border-radius: 12px;
+    border: 1px solid #e4e9f0;
+    text-decoration: none;
+    color: #172438;
+    transition: 0.3s;
+}
+
+.contact-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.09);
+    border-color: #e6a32e;
+}
+
+.contact-icon {
+    width: 55px;
+    height: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #102b4e;
+    color: #e6a32e;
+    border-radius: 12px;
+    font-size: 25px;
+    margin-bottom: 25px;
+}
+
+.contact-card h3 {
+    font-size: 22px;
+    color: #102b4e;
+    margin-bottom: 15px;
+}
+
+.contact-card p {
+    color: #657286;
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+    flex-grow: 1;
+}
+
+.contact-card span {
+    color: #c18419;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+
+/* DIREKTER KONTAKT */
+
+.contact-info-section {
+    padding: 100px 10%;
+    background: #f5f7fa;
+}
+
+.contact-info-content {
+    max-width: 850px;
+    margin: auto;
+}
+
+.contact-info-content h2 {
+    font-size: 40px;
+    color: #102b4e;
+    margin-bottom: 20px;
+}
+
+.contact-info-content > p:not(.section-label) {
+    color: #657286;
+    line-height: 1.8;
+    margin-bottom: 35px;
+}
+
+.contact-detail {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    padding: 25px;
+    margin-bottom: 18px;
+    background: #fff;
+    border-radius: 12px;
+    border: 1px solid #e4e9f0;
+}
+
+.contact-detail-icon {
+    width: 55px;
+    height: 55px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #102b4e;
+    color: #e6a32e;
+    border-radius: 12px;
+    font-size: 23px;
+}
+
+.contact-detail h3 {
+    color: #102b4e;
+    font-size: 17px;
+    margin-bottom: 7px;
+}
+
+.contact-detail a {
+    color: #c18419;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.contact-detail p {
+    color: #657286;
+    line-height: 1.7;
+}
+
+.contact-map-link {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 16px 25px;
+    background: #102b4e;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 7px;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.contact-map-link:hover {
+    background: #e6a32e;
+    color: #102b4e;
+    transform: translateY(-3px);
+}
+
+
+/* SOCIAL MEDIA */
+
+.social-section {
+    padding: 100px 8%;
+    background: #fff;
+}
+
+.social-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.social-card {
+    background: #f5f7fa;
+    border: 1px solid #e4e9f0;
+    border-radius: 12px;
+    padding: 30px;
+    text-decoration: none;
+    color: #172438;
+    transition: 0.3s;
+}
+
+.social-card:hover {
+    transform: translateY(-7px);
+    border-color: #e6a32e;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+}
+
+.social-icon {
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #102b4e;
+    color: #e6a32e;
+    border-radius: 10px;
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.social-card h3 {
+    color: #102b4e;
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.social-card p {
+    color: #657286;
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+.social-card span {
+    color: #c18419;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+
+/* RESPONSIVE KONTAKTSEITE */
+
+@media (max-width: 900px) {
+
+    .contact-card-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .social-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 650px) {
+
+    .contact-links-section,
+    .social-section {
+        padding: 70px 5%;
+    }
+
+    .contact-info-section {
+        padding: 75px 6%;
+    }
+
+    .contact-card-grid,
+    .social-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-heading h2,
+    .contact-info-content h2 {
+        font-size: 30px;
+    }
+
+    .contact-card {
+        padding: 28px;
+    }
+
+    .contact-detail {
+        padding: 18px;
+        gap: 15px;
+    }
+
+    .contact-detail-icon {
+        width: 45px;
+        height: 45px;
+    }
+
+}

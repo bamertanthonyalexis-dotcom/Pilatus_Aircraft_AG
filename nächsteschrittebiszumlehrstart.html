@@ -1,0 +1,100 @@
+
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Schritte bis zum Lehrstart – Pilatus</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <a href="startseite.html" class="logo">
+        <img src="./Bilder/pilatuslogo.png" alt="Pilatus Logo">
+    </a>
+
+    <nav>
+        <a href="startseite.html">Startseite</a>
+        <a href="berufvorstellen.html">Beruf Vorstellen</a>
+        <a href="anvorderungen.html">Anforderungen</a>
+        <a href="vorteilepilatus.html">Vorteile von Pilatus</a>
+        <a href="wasmachtpilatus.html">Was macht Pilatus</a>
+        <a href="nächsteschrittebiszumlehrstart.html" class="active">Schritte bis zum Lehrstart</a>
+		 <a href="kontakt.html">Kontakt & Links</a>
+    </nav>
+</header>
+
+<main>
+
+    <section class="page-hero">
+        <div class="page-hero-content">
+            <p class="subtitle">DEINE ZUKUNFT BEGINNT HIER</p>
+            <h1>Dein nächster Schritt bei <span>Pilatus.</span></h1>
+            <p>Du interessierst dich für Technik und Flugzeuge? Dann nutze deine Chance und lerne den Beruf Polymechaniker kennen.</p>
+        </div>
+    </section>
+
+    <section class="application-section reveal">
+
+        <div class="application-content">
+            <p class="section-label">DEINE CHANCE</p>
+            <h2>Nun liegt es an dir!</h2>
+
+            <p>
+                Du interessierst dich für Technik, Flugzeuge und arbeitest gerne praktisch? Dann bist du bei uns genau richtig!
+            </p>
+
+            <p>
+                Bewirb dich für eine spannende Schnupperlehre inklusive Werkführung und finde heraus, ob der Beruf Polymechaniker oder Polymechanikerin EFZ zu dir passt.
+            </p>
+
+            <p>
+                Unsere Berufsbildner sind super sympathisch, nehmen sich gerne Zeit für dich und helfen dir bei Fragen oder Problemen jederzeit weiter.
+            </p>
+
+            <p>
+                Also, worauf wartest du noch? Nutze deine Chance, lerne unseren Betrieb kennen und probiere selbst aus, was den Beruf so spannend macht!
+            </p>
+
+            <p>
+                Wir freuen uns darauf, dich kennenzulernen und dich vielleicht schon bald bei uns in der Lehrwerkstatt begrüssen zu dürfen!
+            </p>
+
+            <p>
+                <strong>Bis bald bei Pilatus </strong>– vielleicht beginnt hier deine berufliche Zukunft!
+            </p>
+        </div>
+
+        <div class="application-highlight">
+            <span class="application-symbol">✈</span>
+            <p>ENTDECKE DEINE MÖGLICHKEITEN</p>
+            <h3>Vielleicht beginnt deine berufliche Zukunft genau hier.</h3>
+        </div>
+
+    </section>
+
+</main>
+
+<footer>
+    <p>Deine Zukunft beginnt hier.</p>
+    <p class="copyright">© 2026 Pilatus – Informationen zur Ausbildung</p>
+</footer>
+
+<script>
+    const elements = document.querySelectorAll(".reveal");
+
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add("visible");
+                observer.unobserve(entry.target);
+            }
+        });
+    }, { threshold: 0.15 });
+
+    elements.forEach((element) => observer.observe(element));
+</script>
+
+</body>
+</html>

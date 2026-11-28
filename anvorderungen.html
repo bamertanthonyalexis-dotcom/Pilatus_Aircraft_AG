@@ -1,0 +1,129 @@
+
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anforderungen – Pilatus</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <a href="startseite.html" class="logo">
+        <img src="./Bilder/pilatuslogo.png" alt="Pilatus Logo">
+    </a>
+
+    <nav>
+        <a href="startseite.html">Startseite</a>
+        <a href="berufvorstellen.html">Beruf Vorstellen</a>
+        <a href="anvorderungen.html" class="active">Anforderungen</a>
+        <a href="vorteilepilatus.html">Vorteile von Pilatus</a>
+        <a href="wasmachtpilatus.html">Was macht Pilatus</a>
+        <a href="nächsteschrittebiszumlehrstart.html">Schritte bis zum Lehrstart</a>
+		<a href="kontakt.html">Kontakt & Links</a>
+    </nav>
+</header>
+
+<main>
+
+    <section class="page-hero">
+        <div class="page-hero-content">
+            <p class="subtitle">DAS SOLLTEST DU MITBRINGEN</p>
+            <h1>Die Anforderungen an einen <span>Polymechaniker</span></h1>
+            <p>Diese Fähigkeiten und Interessen helfen dir dabei, den Beruf erfolgreich zu erlernen.</p>
+        </div>
+    </section>
+
+    <section class="content-section reveal">
+
+        <div class="section-intro">
+            <p class="section-label">DIE WICHTIGSTEN FÄHIGKEITEN</p>
+            <h2>Was solltest du können?</h2>
+            <p>Für den Beruf Polymechaniker sind sowohl technisches Verständnis als auch praktisches Geschick gefragt.</p>
+        </div>
+
+        <div class="requirement-grid">
+
+            <article class="requirement-card">
+                <span class="requirement-number">01</span>
+                <h3>Gute Mathematikkenntnisse</h3>
+                <p>Mathematik ist wichtig, um Bauteile genau zu berechnen und Messwerte richtig zu verstehen.</p>
+                <ul>
+                    <li>Masse und Abstände berechnen</li>
+                    <li>Genau mit Zahlen und Einheiten arbeiten</li>
+                    <li>Messwerte richtig verstehen</li>
+                </ul>
+            </article>
+
+            <article class="requirement-card">
+                <span class="requirement-number">02</span>
+                <h3>Sehr gutes technisches Verständnis</h3>
+                <p>Du solltest verstehen, wie Maschinen und Werkzeuge funktionieren und wie technische Zusammenhänge aufgebaut sind.</p>
+                <ul>
+                    <li>Maschinen und Werkzeuge verstehen</li>
+                    <li>Technische Zusammenhänge erkennen</li>
+                    <li>Probleme selbstständig lösen können</li>
+                </ul>
+            </article>
+
+            <article class="requirement-card">
+                <span class="requirement-number">03</span>
+                <h3>Freude am praktischen Arbeiten</h3>
+                <p>Im Beruf arbeitest du viel mit den Händen und stellst selbst verschiedene Bauteile her.</p>
+                <ul>
+                    <li>Gerne handwerklich arbeiten</li>
+                    <li>Bauteile selbst herstellen und bearbeiten</li>
+                    <li>Freude am Umgang mit Maschinen haben</li>
+                </ul>
+            </article>
+
+            <article class="requirement-card">
+                <span class="requirement-number">04</span>
+                <h3>Gutes Vorstellungsvermögen</h3>
+                <p>Du musst dir Werkstücke räumlich vorstellen und technische Zeichnungen verstehen können.</p>
+                <ul>
+                    <li>Technische Zeichnungen verstehen</li>
+                    <li>Sich Werkstücke räumlich (3D) vorstellen können</li>
+                    <li>Formen und Grössen richtig einschätzen</li>
+                </ul>
+            </article>
+
+            <article class="requirement-card">
+                <span class="requirement-number">05</span>
+                <h3>Teamfähigkeit und Ausdauer</h3>
+                <p>Bei der täglichen Arbeit ist es wichtig, mit anderen zusammenzuarbeiten und auch bei schwierigen Aufgaben konzentriert zu bleiben.</p>
+                <ul>
+                    <li>Gut mit anderen zusammenarbeiten</li>
+                    <li>Sich gegenseitig unterstützen</li>
+                    <li>Geduldig und konzentriert arbeiten, auch bei schwierigen Aufgaben</li>
+                </ul>
+            </article>
+
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <p>Deine Zukunft beginnt hier.</p>
+    <p class="copyright">© 2026 Pilatus – Informationen zur Ausbildung</p>
+</footer>
+
+<script>
+    const elements = document.querySelectorAll(".reveal");
+
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add("visible");
+                observer.unobserve(entry.target);
+            }
+        });
+    }, { threshold: 0.15 });
+
+    elements.forEach((element) => observer.observe(element));
+</script>
+
+</body>
+</html>

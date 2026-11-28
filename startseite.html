@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pilatus – Deine Zukunft</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+
+        <a href="startseite.html" class="logo">
+            <img src="./Bilder/pilatuslogo.png" alt="Pilatus Logo">
+        </a>
+
+        <nav>
+            <a href="startseite.html" class="active">Startseite</a>
+            <a href="berufvorstellen.html">Beruf Vorstellen</a>
+            <a href="anvorderungen.html">Anforderungen</a>
+            <a href="vorteilepilatus.html">Vorteile von Pilatus</a>
+            <a href="wasmachtpilatus.html">Was macht Pilatus</a>
+            <a href="nächsteschrittebiszumlehrstart.html">Schritte bis zum Lehrstart</a>
+		    <a href="kontakt.html">Kontakt & Links</a>
+        </nav>
+
+    </header>
+
+
+    <main>
+
+        <section class="hero">
+
+            <div class="hero-content">
+
+                <p class="subtitle">DEINE ZUKUNFT. DEINE CHANCE.</p>
+
+                <h1>Starte deine Zukunft bei <span>Pilatus.</span></h1>
+
+                <p class="hero-text">
+                    Entdecke die vielfältigen Möglichkeiten einer Ausbildung
+                    bei Pilatus und erfahre, wie du Teil eines innovativen
+                    Unternehmens werden kannst.
+                </p>
+
+            </div>
+
+        </section>
+		<section class="intro reveal">
+
+            <p class="section-label">WILLKOMMEN BEI PILATUS</p>
+
+            <h2>Deine Karriere hebt ab.</h2>
+
+            <p>
+                Pilatus ist ein international tätiges Unternehmen in der
+                Flugzeugindustrie. Hier erwarten dich spannende Aufgaben,
+                moderne Technologien und viele Möglichkeiten, dich
+                beruflich und persönlich weiterzuentwickeln.
+            </p>
+
+        </section>
+
+
+        <section class="video-section reveal">
+
+            <div class="video-heading">
+
+                <div>
+                    <p class="section-label">EINBLICK IN DIE WELT VON PILATUS</p>
+                    <h2>Erlebe Pilatus</h2>
+                </div>
+
+                <p>
+                    Erhalte einen Einblick in das Unternehmen und entdecke,
+                    was Pilatus als Ausbildungsbetrieb besonders macht.
+                </p>
+
+            </div>
+
+            <div class="video-container">
+
+                <video controls>
+                    <source src="./Videos/video1.mp4" type="video/mp4">
+                    Dein Browser unterstützt dieses Video nicht.
+                </video>
+
+            </div>
+
+        </section>
+		<section class="cta-section reveal">
+
+            <p>DEIN NÄCHSTER SCHRITT</p>
+
+            <h2>Bereit für deine Zukunft?</h2>
+
+            <p>
+                Informiere dich über die verschiedenen Berufe,
+                Anforderungen und Möglichkeiten bei Pilatus.
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+
+        <p>Deine Zukunft beginnt hier.</p>
+
+        <p class="copyright">
+            © 2026 Pilatus – Informationen zur Ausbildung
+        </p>
+
+    </footer>
+
+
+    <script>
+
+        const elements = document.querySelectorAll(".reveal");
+
+        const observer = new IntersectionObserver((entries) => {
+
+            entries.forEach((entry) => {
+
+                if (entry.isIntersecting) {
+
+                    entry.target.classList.add("visible");
+                    observer.unobserve(entry.target);
+
+                }
+
+            });
+
+        }, {
+            threshold: 0.15
+        });
+
+        elements.forEach((element) => {
+            observer.observe(element);
+        });
+
+    </script>
+
+</body>
+</html>

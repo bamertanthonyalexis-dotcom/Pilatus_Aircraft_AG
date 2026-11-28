@@ -1,0 +1,129 @@
+
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vorteile von Pilatus – Pilatus</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <a href="startseite.html" class="logo">
+        <img src="./Bilder/pilatuslogo.png" alt="Pilatus Logo">
+    </a>
+
+    <nav>
+        <a href="startseite.html">Startseite</a>
+        <a href="berufvorstellen.html">Beruf Vorstellen</a>
+        <a href="anvorderungen.html">Anforderungen</a>
+        <a href="vorteilepilatus.html" class="active">Vorteile von Pilatus</a>
+        <a href="wasmachtpilatus.html">Was macht Pilatus</a>
+        <a href="nächsteschrittebiszumlehrstart.html">Schritte bis zum Lehrstart</a>
+		<a href="kontakt.html">Kontakt & Links</a>
+    </nav>
+</header>
+
+<main>
+
+    <section class="page-hero">
+        <div class="page-hero-content">
+            <p class="subtitle">DEINE AUSBILDUNG BEI PILATUS</p>
+            <h1>Warum <span>Pilatus?</span></h1>
+            <p>Entdecke die vielen Vorteile, die dich während deiner Ausbildung bei Pilatus erwarten.</p>
+        </div>
+    </section>
+
+    <section class="content-section reveal">
+
+        <div class="section-intro">
+            <p class="section-label">DEINE VORTEILE</p>
+            <h2>Mehr als nur eine Ausbildung</h2>
+            <p>Pilatus bietet Lernenden verschiedene Vorteile, die den Berufsalltag und die persönliche Entwicklung unterstützen.</p>
+        </div>
+
+        <div class="benefit-grid">
+
+            <article class="benefit-card">
+                <span class="benefit-number">01</span>
+                <h3>Ferien</h3>
+                <p>Im ersten Lehrjahr erhält man 6 Wochen Ferien, wodurch genügend Zeit für Erholung, Freizeit und persönliche Aktivitäten bleibt.</p>
+            </article>
+
+            <article class="benefit-card">
+                <span class="benefit-number">02</span>
+                <h3>Laptop</h3>
+                <p>Pilatus unterstützt die Lernenden mit 500 CHF beim Kauf eines eigenen Laptops, den man für die Berufsschule und den Arbeitsalltag nutzen kann.</p>
+            </article>
+
+            <article class="benefit-card">
+                <span class="benefit-number">03</span>
+                <h3>13. Monatslohn</h3>
+                <p>Zusätzlich zum normalen Monatslohn erhält man einen 13. Monatslohn, was einen finanziellen Vorteil während der Ausbildung bietet.</p>
+            </article>
+
+            <article class="benefit-card">
+                <span class="benefit-number">04</span>
+                <h3>GA</h3>
+                <p>Alle Lernenden erhalten ein Generalabonnement (GA), mit dem sie den öffentlichen Verkehr in der ganzen Schweiz nutzen können.</p>
+            </article>
+
+            <article class="benefit-card">
+                <span class="benefit-number">05</span>
+                <h3>Rundflug</h3>
+                <p>Während der Lehre darf man einen Rundflug mit der PC-12 PRO erleben und bekommt dadurch einen besonderen Einblick in die Welt der Pilatus-Flugzeuge.</p>
+            </article>
+
+            <article class="benefit-card">
+                <span class="benefit-number">06</span>
+                <h3>Arbeitszeiten</h3>
+                <p>Durch teilweise flexible Arbeitszeiten hat man eine gewisse Freiheit bei der Gestaltung des eigenen Arbeitstages.</p>
+            </article>
+
+            <article class="benefit-card">
+                <span class="benefit-number">07</span>
+                <h3>Flugzeuge</h3>
+                <p>Während der Ausbildung arbeitet man direkt an und in echten Flugzeugen und sieht, wie die selbst hergestellten Teile später eingesetzt werden.</p>
+            </article>
+
+            <article class="benefit-card">
+                <span class="benefit-number">08</span>
+                <h3>Rotation</h3>
+                <p>Durch verschiedene Einsätze von jeweils 3 bis 6 Wochen lernt man unterschiedliche Berufe und Abteilungen bei Pilatus kennen und erhält einen vielseitigen Einblick in den Betrieb.</p>
+            </article>
+
+        </div>
+
+    </section>
+
+    <section class="benefit-ending reveal">
+        <p class="section-label">DEINE MÖGLICHKEITEN</p>
+        <h2>Eine Ausbildung mit vielen Perspektiven.</h2>
+        <p>Bei Pilatus sammelst du praktische Erfahrungen und lernst verschiedene Bereiche eines internationalen Flugzeugherstellers kennen.</p>
+    </section>
+
+</main>
+
+<footer>
+    <p>Deine Zukunft beginnt hier.</p>
+    <p class="copyright">© 2026 Pilatus – Informationen zur Ausbildung</p>
+</footer>
+
+<script>
+    const elements = document.querySelectorAll(".reveal");
+
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add("visible");
+                observer.unobserve(entry.target);
+            }
+        });
+    }, { threshold: 0.15 });
+
+    elements.forEach((element) => observer.observe(element));
+</script>
+
+</body>
+</html>
